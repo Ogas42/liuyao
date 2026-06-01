@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "num_samples": 448,
+  "latent_dim": 8,
+  "checkpoint": "runs\\quick_real_v2\\best_model.pt",
+  "embeddings": "processed\\semantic_embeddings.npz"
+}

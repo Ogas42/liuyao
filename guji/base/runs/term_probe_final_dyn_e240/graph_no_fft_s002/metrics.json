@@ -1,0 +1,2804 @@
+{
+  "config": {
+    "samples": "processed/samples.jsonl",
+    "plus_summary": "processed_plus/summary.json",
+    "output_dir": "runs\\term_probe_final_dyn_e240\\graph_no_fft_s002",
+    "seed": 2,
+    "text_types": "all",
+    "encoder": "graph_no_fft",
+    "hidden_dim": 64,
+    "batch_size": 64,
+    "epochs": 240,
+    "patience": 40,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "min_train_positive": 5,
+    "position_mask_prob": 0.25,
+    "line_dropout_prob": 0.1,
+    "transition_weight": 0.05,
+    "line_transition_weight": 0.1,
+    "final_train": true,
+    "train_hexagrams": 48,
+    "val_hexagrams": 8,
+    "device": "auto"
+  },
+  "best_epoch": 239,
+  "terms": [
+    {
+      "id": "ji",
+      "label": "吉"
+    },
+    {
+      "id": "xiong",
+      "label": "凶"
+    },
+    {
+      "id": "hui",
+      "label": "悔"
+    },
+    {
+      "id": "lin",
+      "label": "吝"
+    },
+    {
+      "id": "wu_jiu",
+      "label": "无咎/無咎"
+    },
+    {
+      "id": "jiu_any",
+      "label": "咎"
+    },
+    {
+      "id": "li",
+      "label": "利"
+    },
+    {
+      "id": "bu_li",
+      "label": "不利"
+    },
+    {
+      "id": "zhen",
+      "label": "貞/贞"
+    },
+    {
+      "id": "li_zhen",
+      "label": "利貞/利贞"
+    },
+    {
+      "id": "li_strict",
+      "label": "厲/厉"
+    },
+    {
+      "id": "fu",
+      "label": "孚"
+    },
+    {
+      "id": "zheng",
+      "label": "征"
+    },
+    {
+      "id": "heng",
+      "label": "亨"
+    },
+    {
+      "id": "auspicious",
+      "label": "吉利總軸"
+    },
+    {
+      "id": "adverse",
+      "label": "凶咎總軸"
+    }
+  ],
+  "term_train_counts": [
+    141.0,
+    57.0,
+    32.0,
+    20.0,
+    93.0,
+    6.0,
+    98.0,
+    21.0,
+    108.0,
+    23.0,
+    27.0,
+    38.0,
+    19.0,
+    47.0,
+    296.0,
+    149.0
+  ],
+  "pos_weight": [
+    2.177304983139038,
+    6.859649181365967,
+    13.0,
+    21.399999618530273,
+    3.817204236984253,
+    30.0,
+    3.5714285373687744,
+    20.33333396911621,
+    3.1481480598449707,
+    18.478260040283203,
+    15.592592239379883,
+    10.789473533630371,
+    22.578947067260742,
+    8.531914710998535,
+    1.0,
+    2.006711483001709
+  ],
+  "tuned_thresholds": [
+    0.3499999940395355,
+    0.29999998211860657,
+    0.2499999850988388,
+    0.3999999761581421,
+    0.3499999940395355,
+    0.3499999940395355,
+    0.3999999761581421,
+    0.5,
+    0.29999998211860657,
+    0.3499999940395355,
+    0.3999999761581421,
+    0.29999998211860657,
+    0.3999999761581421,
+    0.3499999940395355,
+    0.5,
+    0.44999998807907104
+  ],
+  "splits": {
+    "train_samples": 448,
+    "val_samples": 448,
+    "test_samples": 448
+  },
+  "plus_summary": {
+    "segments": 614,
+    "judgment_terms": {
+      "凶": 210,
+      "吉": 272,
+      "災": 30,
+      "福": 82,
+      "利": 118,
+      "咎": 24,
+      "吝": 16,
+      "悔": 20,
+      "禍": 26,
+      "亨": 47,
+      "貞": 33,
+      "有慶": 4,
+      "不利": 34,
+      "孚": 12,
+      "無咎": 7,
+      "厲": 2,
+      "征": 9,
+      "灾": 14,
+      "贞": 28,
+      "祸": 3,
+      "无咎": 31,
+      "厉": 11,
+      "有庆": 8
+    }
+  },
+  "train": {
+    "model": {
+      "bce": 0.1404622346162796,
+      "micro_precision": 0.802251935005188,
+      "micro_recall": 0.9702127575874329,
+      "micro_f1": 0.8782742619514465,
+      "macro_f1": 0.8420041799545288,
+      "pred_positive_rate": 0.1982421875,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.5,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.8227847814559937,
+          "recall": 0.9219858050346375,
+          "f1": 0.8695652484893799
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.5,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.6785714030265808,
+          "recall": 1.0,
+          "f1": 0.8085106015205383
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.5,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.6530612111091614,
+          "recall": 1.0,
+          "f1": 0.790123462677002
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.5,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 0.6451612710952759,
+          "recall": 1.0,
+          "f1": 0.7843137383460999
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.5,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.7322834730148315,
+          "recall": 1.0,
+          "f1": 0.8454545736312866
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.5,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 0.6666666865348816,
+          "recall": 1.0,
+          "f1": 0.800000011920929
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.5,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.8151260614395142,
+          "recall": 0.9897959232330322,
+          "f1": 0.8940092325210571
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 0.7777777910232544,
+          "recall": 1.0,
+          "f1": 0.875
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.5,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.7642857432365417,
+          "recall": 0.9907407164573669,
+          "f1": 0.8629032373428345
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.5,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 0.6052631735801697,
+          "recall": 1.0,
+          "f1": 0.7540983557701111
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.5,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 0.6428571343421936,
+          "recall": 1.0,
+          "f1": 0.7826087474822998
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.5,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.7450980544090271,
+          "recall": 1.0,
+          "f1": 0.8539325594902039
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.5,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 0.6785714030265808,
+          "recall": 1.0,
+          "f1": 0.8085106015205383
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.5,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 0.7580645084381104,
+          "recall": 1.0,
+          "f1": 0.8623853325843811
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.9328858852386475,
+          "recall": 0.9391891956329346,
+          "f1": 0.936026930809021
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.5,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.9177215099334717,
+          "recall": 0.9731543660163879,
+          "f1": 0.9446254372596741
+        }
+      ]
+    },
+    "calibrated_model": {
+      "bce": 0.0937645435333252,
+      "micro_precision": 0.9563196897506714,
+      "micro_recall": 0.8757447004318237,
+      "micro_f1": 0.9142603874206543,
+      "macro_f1": 0.929426908493042,
+      "pred_positive_rate": 0.1501116007566452,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.5,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.939130425453186,
+          "recall": 0.7659574747085571,
+          "f1": 0.84375
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.5,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.9814814925193787,
+          "recall": 0.9298245906829834,
+          "f1": 0.954954981803894
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.5,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.9655172228813171,
+          "recall": 0.875,
+          "f1": 0.9180327653884888
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.5,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 1.0,
+          "recall": 0.949999988079071,
+          "f1": 0.9743589162826538
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.5,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.9418604373931885,
+          "recall": 0.8709677457809448,
+          "f1": 0.9050279259681702
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.5,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 1.0,
+          "recall": 0.8333333134651184,
+          "f1": 0.9090909361839294
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.5,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.9529411792755127,
+          "recall": 0.8265306353569031,
+          "f1": 0.8852459192276001
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.5,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.9418604373931885,
+          "recall": 0.75,
+          "f1": 0.8350515365600586
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.5,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 1.0,
+          "recall": 0.9130434989929199,
+          "f1": 0.9545454382896423
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.5,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 1.0,
+          "recall": 0.9259259104728699,
+          "f1": 0.9615384340286255
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.5,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.9696969985961914,
+          "recall": 0.8421052694320679,
+          "f1": 0.9014084935188293
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.5,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 1.0,
+          "recall": 0.9473684430122375,
+          "f1": 0.9729729890823364
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.5,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 1.0,
+          "recall": 0.978723406791687,
+          "f1": 0.9892473220825195
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.9328858852386475,
+          "recall": 0.9391891956329346,
+          "f1": 0.936026930809021
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.5,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.9777777791023254,
+          "recall": 0.8859060406684875,
+          "f1": 0.9295774698257446
+        }
+      ]
+    },
+    "threshold_model": {
+      "bce": 0.0937645435333252,
+      "micro_precision": 0.9301745891571045,
+      "micro_recall": 0.9523404240608215,
+      "micro_f1": 0.9411270618438721,
+      "macro_f1": 0.9631118774414062,
+      "pred_positive_rate": 0.1501116007566452,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.3499999940395355,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.8630136847496033,
+          "recall": 0.8936170339584351,
+          "f1": 0.878048837184906
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.29999998211860657,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.949999988079071,
+          "recall": 1.0,
+          "f1": 0.9743589162826538
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.2499999850988388,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.9696969985961914,
+          "recall": 1.0,
+          "f1": 0.9846153855323792
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.3999999761581421,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 0.9523809552192688,
+          "recall": 1.0,
+          "f1": 0.9756097793579102
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.3499999940395355,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.9090909361839294,
+          "recall": 0.9677419066429138,
+          "f1": 0.9375
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.3499999940395355,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.3999999761581421,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.9578947424888611,
+          "recall": 0.9285714030265808,
+          "f1": 0.9430052042007446
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.29999998211860657,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.8548387289047241,
+          "recall": 0.9814814925193787,
+          "f1": 0.91379314661026
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.3499999940395355,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 0.9583333134651184,
+          "recall": 1.0,
+          "f1": 0.978723406791687
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.3999999761581421,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.29999998211860657,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.9268292784690857,
+          "recall": 1.0,
+          "f1": 0.9620252847671509
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.3999999761581421,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 0.949999988079071,
+          "recall": 1.0,
+          "f1": 0.9743589162826538
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.3499999940395355,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.9328858852386475,
+          "recall": 0.9391891956329346,
+          "f1": 0.936026930809021
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.44999998807907104,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.978723406791687,
+          "recall": 0.926174521446228,
+          "f1": 0.9517241716384888
+        }
+      ]
+    },
+    "mean_baseline": {
+      "bce": 0.36254316568374634,
+      "micro_precision": 0.6607142686843872,
+      "micro_recall": 0.2519148886203766,
+      "micro_f1": 0.36475664377212524,
+      "macro_f1": 0.04973118379712105,
+      "pred_positive_rate": 0.0625,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.5,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.5,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.5,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.5,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.5,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.5,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.5,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.5,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.5,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.5,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.5,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.5,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.5,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.6607142686843872,
+          "recall": 1.0,
+          "f1": 0.7956989407539368
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.5,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ]
+    },
+    "position_baseline": {
+      "bce": 0.3260946273803711,
+      "micro_precision": 0.65625,
+      "micro_recall": 0.3574468195438385,
+      "micro_f1": 0.4628099501132965,
+      "macro_f1": 0.17080485820770264,
+      "pred_positive_rate": 0.0892857164144516,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.5,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.5,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.5,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.5,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.5,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.5,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.5,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.65625,
+          "recall": 0.4285714328289032,
+          "f1": 0.5185185074806213
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.5,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.53125,
+          "recall": 0.31481480598449707,
+          "f1": 0.39534881711006165
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.5,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.5,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.5,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.5,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.5,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 0.609375,
+          "recall": 0.8297872543334961,
+          "f1": 0.7027027010917664
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.7057291865348816,
+          "recall": 0.9155405163764954,
+          "f1": 0.7970588207244873
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.5,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.53125,
+          "recall": 0.2281879186630249,
+          "f1": 0.31924882531166077
+        }
+      ]
+    },
+    "deltas": {
+      "bce_minus_mean": -0.22208093106746674,
+      "bce_minus_position": -0.1856323927640915,
+      "micro_f1_minus_mean": 0.5135176181793213,
+      "micro_f1_minus_position": 0.41546431183815,
+      "macro_f1_minus_mean": 0.7922729961574078,
+      "macro_f1_minus_position": 0.6711993217468262,
+      "calibrated_bce_minus_mean": -0.26877862215042114,
+      "calibrated_bce_minus_position": -0.2323300838470459,
+      "calibrated_micro_f1_minus_mean": 0.549503743648529,
+      "calibrated_micro_f1_minus_position": 0.4514504373073578,
+      "calibrated_macro_f1_minus_mean": 0.8796957246959209,
+      "calibrated_macro_f1_minus_position": 0.7586220502853394,
+      "threshold_micro_f1_minus_mean": 0.5763704180717468,
+      "threshold_micro_f1_minus_position": 0.47831711173057556,
+      "threshold_macro_f1_minus_mean": 0.9133806936442852,
+      "threshold_macro_f1_minus_position": 0.7923070192337036
+    }
+  },
+  "val": {
+    "model": {
+      "bce": 0.1404622346162796,
+      "micro_precision": 0.802251935005188,
+      "micro_recall": 0.9702127575874329,
+      "micro_f1": 0.8782742619514465,
+      "macro_f1": 0.8420041799545288,
+      "pred_positive_rate": 0.1982421875,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.5,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.8227847814559937,
+          "recall": 0.9219858050346375,
+          "f1": 0.8695652484893799
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.5,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.6785714030265808,
+          "recall": 1.0,
+          "f1": 0.8085106015205383
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.5,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.6530612111091614,
+          "recall": 1.0,
+          "f1": 0.790123462677002
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.5,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 0.6451612710952759,
+          "recall": 1.0,
+          "f1": 0.7843137383460999
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.5,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.7322834730148315,
+          "recall": 1.0,
+          "f1": 0.8454545736312866
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.5,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 0.6666666865348816,
+          "recall": 1.0,
+          "f1": 0.800000011920929
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.5,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.8151260614395142,
+          "recall": 0.9897959232330322,
+          "f1": 0.8940092325210571
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 0.7777777910232544,
+          "recall": 1.0,
+          "f1": 0.875
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.5,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.7642857432365417,
+          "recall": 0.9907407164573669,
+          "f1": 0.8629032373428345
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.5,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 0.6052631735801697,
+          "recall": 1.0,
+          "f1": 0.7540983557701111
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.5,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 0.6428571343421936,
+          "recall": 1.0,
+          "f1": 0.7826087474822998
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.5,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.7450980544090271,
+          "recall": 1.0,
+          "f1": 0.8539325594902039
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.5,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 0.6785714030265808,
+          "recall": 1.0,
+          "f1": 0.8085106015205383
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.5,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 0.7580645084381104,
+          "recall": 1.0,
+          "f1": 0.8623853325843811
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.9328858852386475,
+          "recall": 0.9391891956329346,
+          "f1": 0.936026930809021
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.5,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.9177215099334717,
+          "recall": 0.9731543660163879,
+          "f1": 0.9446254372596741
+        }
+      ]
+    },
+    "calibrated_model": {
+      "bce": 0.0937645435333252,
+      "micro_precision": 0.9563196897506714,
+      "micro_recall": 0.8757447004318237,
+      "micro_f1": 0.9142603874206543,
+      "macro_f1": 0.929426908493042,
+      "pred_positive_rate": 0.1501116007566452,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.5,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.939130425453186,
+          "recall": 0.7659574747085571,
+          "f1": 0.84375
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.5,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.9814814925193787,
+          "recall": 0.9298245906829834,
+          "f1": 0.954954981803894
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.5,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.9655172228813171,
+          "recall": 0.875,
+          "f1": 0.9180327653884888
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.5,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 1.0,
+          "recall": 0.949999988079071,
+          "f1": 0.9743589162826538
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.5,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.9418604373931885,
+          "recall": 0.8709677457809448,
+          "f1": 0.9050279259681702
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.5,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 1.0,
+          "recall": 0.8333333134651184,
+          "f1": 0.9090909361839294
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.5,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.9529411792755127,
+          "recall": 0.8265306353569031,
+          "f1": 0.8852459192276001
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.5,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.9418604373931885,
+          "recall": 0.75,
+          "f1": 0.8350515365600586
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.5,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 1.0,
+          "recall": 0.9130434989929199,
+          "f1": 0.9545454382896423
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.5,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 1.0,
+          "recall": 0.9259259104728699,
+          "f1": 0.9615384340286255
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.5,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.9696969985961914,
+          "recall": 0.8421052694320679,
+          "f1": 0.9014084935188293
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.5,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 1.0,
+          "recall": 0.9473684430122375,
+          "f1": 0.9729729890823364
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.5,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 1.0,
+          "recall": 0.978723406791687,
+          "f1": 0.9892473220825195
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.9328858852386475,
+          "recall": 0.9391891956329346,
+          "f1": 0.936026930809021
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.5,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.9777777791023254,
+          "recall": 0.8859060406684875,
+          "f1": 0.9295774698257446
+        }
+      ]
+    },
+    "threshold_model": {
+      "bce": 0.0937645435333252,
+      "micro_precision": 0.9301745891571045,
+      "micro_recall": 0.9523404240608215,
+      "micro_f1": 0.9411270618438721,
+      "macro_f1": 0.9631118774414062,
+      "pred_positive_rate": 0.1501116007566452,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.3499999940395355,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.8630136847496033,
+          "recall": 0.8936170339584351,
+          "f1": 0.878048837184906
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.29999998211860657,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.949999988079071,
+          "recall": 1.0,
+          "f1": 0.9743589162826538
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.2499999850988388,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.9696969985961914,
+          "recall": 1.0,
+          "f1": 0.9846153855323792
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.3999999761581421,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 0.9523809552192688,
+          "recall": 1.0,
+          "f1": 0.9756097793579102
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.3499999940395355,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.9090909361839294,
+          "recall": 0.9677419066429138,
+          "f1": 0.9375
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.3499999940395355,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.3999999761581421,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.9578947424888611,
+          "recall": 0.9285714030265808,
+          "f1": 0.9430052042007446
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.29999998211860657,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.8548387289047241,
+          "recall": 0.9814814925193787,
+          "f1": 0.91379314661026
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.3499999940395355,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 0.9583333134651184,
+          "recall": 1.0,
+          "f1": 0.978723406791687
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.3999999761581421,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.29999998211860657,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.9268292784690857,
+          "recall": 1.0,
+          "f1": 0.9620252847671509
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.3999999761581421,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 0.949999988079071,
+          "recall": 1.0,
+          "f1": 0.9743589162826538
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.3499999940395355,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.9328858852386475,
+          "recall": 0.9391891956329346,
+          "f1": 0.936026930809021
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.44999998807907104,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.978723406791687,
+          "recall": 0.926174521446228,
+          "f1": 0.9517241716384888
+        }
+      ]
+    },
+    "mean_baseline": {
+      "bce": 0.36254316568374634,
+      "micro_precision": 0.6607142686843872,
+      "micro_recall": 0.2519148886203766,
+      "micro_f1": 0.36475664377212524,
+      "macro_f1": 0.04973118379712105,
+      "pred_positive_rate": 0.0625,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.5,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.5,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.5,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.5,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.5,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.5,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.5,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.5,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.5,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.5,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.5,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.5,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.5,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.6607142686843872,
+          "recall": 1.0,
+          "f1": 0.7956989407539368
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.5,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ]
+    },
+    "position_baseline": {
+      "bce": 0.3260946273803711,
+      "micro_precision": 0.65625,
+      "micro_recall": 0.3574468195438385,
+      "micro_f1": 0.4628099501132965,
+      "macro_f1": 0.17080485820770264,
+      "pred_positive_rate": 0.0892857164144516,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.5,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.5,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.5,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.5,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.5,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.5,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.5,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.65625,
+          "recall": 0.4285714328289032,
+          "f1": 0.5185185074806213
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.5,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.53125,
+          "recall": 0.31481480598449707,
+          "f1": 0.39534881711006165
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.5,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.5,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.5,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.5,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.5,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 0.609375,
+          "recall": 0.8297872543334961,
+          "f1": 0.7027027010917664
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.7057291865348816,
+          "recall": 0.9155405163764954,
+          "f1": 0.7970588207244873
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.5,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.53125,
+          "recall": 0.2281879186630249,
+          "f1": 0.31924882531166077
+        }
+      ]
+    },
+    "deltas": {
+      "bce_minus_mean": -0.22208093106746674,
+      "bce_minus_position": -0.1856323927640915,
+      "micro_f1_minus_mean": 0.5135176181793213,
+      "micro_f1_minus_position": 0.41546431183815,
+      "macro_f1_minus_mean": 0.7922729961574078,
+      "macro_f1_minus_position": 0.6711993217468262,
+      "calibrated_bce_minus_mean": -0.26877862215042114,
+      "calibrated_bce_minus_position": -0.2323300838470459,
+      "calibrated_micro_f1_minus_mean": 0.549503743648529,
+      "calibrated_micro_f1_minus_position": 0.4514504373073578,
+      "calibrated_macro_f1_minus_mean": 0.8796957246959209,
+      "calibrated_macro_f1_minus_position": 0.7586220502853394,
+      "threshold_micro_f1_minus_mean": 0.5763704180717468,
+      "threshold_micro_f1_minus_position": 0.47831711173057556,
+      "threshold_macro_f1_minus_mean": 0.9133806936442852,
+      "threshold_macro_f1_minus_position": 0.7923070192337036
+    }
+  },
+  "test": {
+    "model": {
+      "bce": 0.1404622346162796,
+      "micro_precision": 0.802251935005188,
+      "micro_recall": 0.9702127575874329,
+      "micro_f1": 0.8782742619514465,
+      "macro_f1": 0.8420041799545288,
+      "pred_positive_rate": 0.1982421875,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.5,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.8227847814559937,
+          "recall": 0.9219858050346375,
+          "f1": 0.8695652484893799
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.5,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.6785714030265808,
+          "recall": 1.0,
+          "f1": 0.8085106015205383
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.5,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.6530612111091614,
+          "recall": 1.0,
+          "f1": 0.790123462677002
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.5,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 0.6451612710952759,
+          "recall": 1.0,
+          "f1": 0.7843137383460999
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.5,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.7322834730148315,
+          "recall": 1.0,
+          "f1": 0.8454545736312866
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.5,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 0.6666666865348816,
+          "recall": 1.0,
+          "f1": 0.800000011920929
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.5,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.8151260614395142,
+          "recall": 0.9897959232330322,
+          "f1": 0.8940092325210571
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 0.7777777910232544,
+          "recall": 1.0,
+          "f1": 0.875
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.5,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.7642857432365417,
+          "recall": 0.9907407164573669,
+          "f1": 0.8629032373428345
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.5,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 0.6052631735801697,
+          "recall": 1.0,
+          "f1": 0.7540983557701111
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.5,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 0.6428571343421936,
+          "recall": 1.0,
+          "f1": 0.7826087474822998
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.5,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.7450980544090271,
+          "recall": 1.0,
+          "f1": 0.8539325594902039
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.5,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 0.6785714030265808,
+          "recall": 1.0,
+          "f1": 0.8085106015205383
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.5,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 0.7580645084381104,
+          "recall": 1.0,
+          "f1": 0.8623853325843811
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.9328858852386475,
+          "recall": 0.9391891956329346,
+          "f1": 0.936026930809021
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.5,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.9177215099334717,
+          "recall": 0.9731543660163879,
+          "f1": 0.9446254372596741
+        }
+      ]
+    },
+    "calibrated_model": {
+      "bce": 0.0937645435333252,
+      "micro_precision": 0.9563196897506714,
+      "micro_recall": 0.8757447004318237,
+      "micro_f1": 0.9142603874206543,
+      "macro_f1": 0.929426908493042,
+      "pred_positive_rate": 0.1501116007566452,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.5,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.939130425453186,
+          "recall": 0.7659574747085571,
+          "f1": 0.84375
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.5,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.9814814925193787,
+          "recall": 0.9298245906829834,
+          "f1": 0.954954981803894
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.5,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.9655172228813171,
+          "recall": 0.875,
+          "f1": 0.9180327653884888
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.5,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 1.0,
+          "recall": 0.949999988079071,
+          "f1": 0.9743589162826538
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.5,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.9418604373931885,
+          "recall": 0.8709677457809448,
+          "f1": 0.9050279259681702
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.5,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 1.0,
+          "recall": 0.8333333134651184,
+          "f1": 0.9090909361839294
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.5,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.9529411792755127,
+          "recall": 0.8265306353569031,
+          "f1": 0.8852459192276001
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.5,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.9418604373931885,
+          "recall": 0.75,
+          "f1": 0.8350515365600586
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.5,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 1.0,
+          "recall": 0.9130434989929199,
+          "f1": 0.9545454382896423
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.5,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 1.0,
+          "recall": 0.9259259104728699,
+          "f1": 0.9615384340286255
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.5,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.9696969985961914,
+          "recall": 0.8421052694320679,
+          "f1": 0.9014084935188293
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.5,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 1.0,
+          "recall": 0.9473684430122375,
+          "f1": 0.9729729890823364
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.5,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 1.0,
+          "recall": 0.978723406791687,
+          "f1": 0.9892473220825195
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.9328858852386475,
+          "recall": 0.9391891956329346,
+          "f1": 0.936026930809021
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.5,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.9777777791023254,
+          "recall": 0.8859060406684875,
+          "f1": 0.9295774698257446
+        }
+      ]
+    },
+    "threshold_model": {
+      "bce": 0.0937645435333252,
+      "micro_precision": 0.9301745891571045,
+      "micro_recall": 0.9523404240608215,
+      "micro_f1": 0.9411270618438721,
+      "macro_f1": 0.9631118774414062,
+      "pred_positive_rate": 0.1501116007566452,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.3499999940395355,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.8630136847496033,
+          "recall": 0.8936170339584351,
+          "f1": 0.878048837184906
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.29999998211860657,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.949999988079071,
+          "recall": 1.0,
+          "f1": 0.9743589162826538
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.2499999850988388,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.9696969985961914,
+          "recall": 1.0,
+          "f1": 0.9846153855323792
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.3999999761581421,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 0.9523809552192688,
+          "recall": 1.0,
+          "f1": 0.9756097793579102
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.3499999940395355,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.9090909361839294,
+          "recall": 0.9677419066429138,
+          "f1": 0.9375
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.3499999940395355,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.3999999761581421,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.9578947424888611,
+          "recall": 0.9285714030265808,
+          "f1": 0.9430052042007446
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.29999998211860657,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.8548387289047241,
+          "recall": 0.9814814925193787,
+          "f1": 0.91379314661026
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.3499999940395355,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 0.9583333134651184,
+          "recall": 1.0,
+          "f1": 0.978723406791687
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.3999999761581421,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.29999998211860657,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.9268292784690857,
+          "recall": 1.0,
+          "f1": 0.9620252847671509
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.3999999761581421,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 0.949999988079071,
+          "recall": 1.0,
+          "f1": 0.9743589162826538
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.3499999940395355,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.9328858852386475,
+          "recall": 0.9391891956329346,
+          "f1": 0.936026930809021
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.44999998807907104,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.978723406791687,
+          "recall": 0.926174521446228,
+          "f1": 0.9517241716384888
+        }
+      ]
+    },
+    "mean_baseline": {
+      "bce": 0.36254316568374634,
+      "micro_precision": 0.6607142686843872,
+      "micro_recall": 0.2519148886203766,
+      "micro_f1": 0.36475664377212524,
+      "macro_f1": 0.04973118379712105,
+      "pred_positive_rate": 0.0625,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.5,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.5,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.5,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.5,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.5,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.5,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.5,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.5,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.5,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.5,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.5,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.5,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.5,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.6607142686843872,
+          "recall": 1.0,
+          "f1": 0.7956989407539368
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.5,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ]
+    },
+    "position_baseline": {
+      "bce": 0.3260946273803711,
+      "micro_precision": 0.65625,
+      "micro_recall": 0.3574468195438385,
+      "micro_f1": 0.4628099501132965,
+      "macro_f1": 0.17080485820770264,
+      "pred_positive_rate": 0.0892857164144516,
+      "target_positive_rate": 0.1639229953289032,
+      "per_term": [
+        {
+          "id": "ji",
+          "label": "吉",
+          "threshold": 0.5,
+          "support": 141.0,
+          "prevalence": 0.3147321343421936,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "xiong",
+          "label": "凶",
+          "threshold": 0.5,
+          "support": 57.0,
+          "prevalence": 0.1272321492433548,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "hui",
+          "label": "悔",
+          "threshold": 0.5,
+          "support": 32.0,
+          "prevalence": 0.0714285746216774,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "lin",
+          "label": "吝",
+          "threshold": 0.5,
+          "support": 20.0,
+          "prevalence": 0.0446428582072258,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "wu_jiu",
+          "label": "无咎/無咎",
+          "threshold": 0.5,
+          "support": 93.0,
+          "prevalence": 0.2075892835855484,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "jiu_any",
+          "label": "咎",
+          "threshold": 0.5,
+          "support": 6.0,
+          "prevalence": 0.013392857275903225,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li",
+          "label": "利",
+          "threshold": 0.5,
+          "support": 98.0,
+          "prevalence": 0.21875,
+          "precision": 0.65625,
+          "recall": 0.4285714328289032,
+          "f1": 0.5185185074806213
+        },
+        {
+          "id": "bu_li",
+          "label": "不利",
+          "threshold": 0.5,
+          "support": 21.0,
+          "prevalence": 0.046875,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "zhen",
+          "label": "貞/贞",
+          "threshold": 0.5,
+          "support": 108.0,
+          "prevalence": 0.2410714328289032,
+          "precision": 0.53125,
+          "recall": 0.31481480598449707,
+          "f1": 0.39534881711006165
+        },
+        {
+          "id": "li_zhen",
+          "label": "利貞/利贞",
+          "threshold": 0.5,
+          "support": 23.0,
+          "prevalence": 0.0513392873108387,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "li_strict",
+          "label": "厲/厉",
+          "threshold": 0.5,
+          "support": 27.0,
+          "prevalence": 0.0602678582072258,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "fu",
+          "label": "孚",
+          "threshold": 0.5,
+          "support": 38.0,
+          "prevalence": 0.0848214253783226,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "zheng",
+          "label": "征",
+          "threshold": 0.5,
+          "support": 19.0,
+          "prevalence": 0.0424107126891613,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": "heng",
+          "label": "亨",
+          "threshold": 0.5,
+          "support": 47.0,
+          "prevalence": 0.1049107164144516,
+          "precision": 0.609375,
+          "recall": 0.8297872543334961,
+          "f1": 0.7027027010917664
+        },
+        {
+          "id": "auspicious",
+          "label": "吉利總軸",
+          "threshold": 0.5,
+          "support": 296.0,
+          "prevalence": 0.6607142686843872,
+          "precision": 0.7057291865348816,
+          "recall": 0.9155405163764954,
+          "f1": 0.7970588207244873
+        },
+        {
+          "id": "adverse",
+          "label": "凶咎總軸",
+          "threshold": 0.5,
+          "support": 149.0,
+          "prevalence": 0.3325892984867096,
+          "precision": 0.53125,
+          "recall": 0.2281879186630249,
+          "f1": 0.31924882531166077
+        }
+      ]
+    },
+    "deltas": {
+      "bce_minus_mean": -0.22208093106746674,
+      "bce_minus_position": -0.1856323927640915,
+      "micro_f1_minus_mean": 0.5135176181793213,
+      "micro_f1_minus_position": 0.41546431183815,
+      "macro_f1_minus_mean": 0.7922729961574078,
+      "macro_f1_minus_position": 0.6711993217468262,
+      "calibrated_bce_minus_mean": -0.26877862215042114,
+      "calibrated_bce_minus_position": -0.2323300838470459,
+      "calibrated_micro_f1_minus_mean": 0.549503743648529,
+      "calibrated_micro_f1_minus_position": 0.4514504373073578,
+      "calibrated_macro_f1_minus_mean": 0.8796957246959209,
+      "calibrated_macro_f1_minus_position": 0.7586220502853394,
+      "threshold_micro_f1_minus_mean": 0.5763704180717468,
+      "threshold_micro_f1_minus_position": 0.47831711173057556,
+      "threshold_macro_f1_minus_mean": 0.9133806936442852,
+      "threshold_macro_f1_minus_position": 0.7923070192337036
+    }
+  }
+}

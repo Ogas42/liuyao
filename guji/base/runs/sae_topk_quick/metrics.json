@@ -1,0 +1,61 @@
+{
+  "config": {
+    "embeddings": "processed\\semantic_embeddings.npz",
+    "output_dir": "runs\\sae_topk_quick",
+    "seed": 0,
+    "feature_dim": 128,
+    "activation": "topk",
+    "top_k": 8,
+    "batch_size": 64,
+    "epochs": 30,
+    "patience": 10,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "l1_weight": 0.0001,
+    "train_hexagrams": 48,
+    "val_hexagrams": 8,
+    "device": "cpu"
+  },
+  "model_config": {
+    "input_dim": 64,
+    "feature_dim": 128,
+    "activation": "topk",
+    "top_k": 8
+  },
+  "best_epoch": 30,
+  "splits": {
+    "train_samples": 336,
+    "val_samples": 56,
+    "test_samples": 56
+  },
+  "train": {
+    "loss": 0.5659536520640055,
+    "recon_mse": 0.5659445921579996,
+    "l1": 0.09058610225717227,
+    "active_features_per_sample": 8.0,
+    "recon_cosine": 0.6406355810662111,
+    "dead_feature_fraction": 0.0,
+    "feature_density": 0.0625,
+    "mean_feature_activation": 0.08868369460105896
+  },
+  "val": {
+    "loss": 0.9167648553848267,
+    "recon_mse": 0.9167572259902954,
+    "l1": 0.07607264071702957,
+    "active_features_per_sample": 8.0,
+    "recon_cosine": 0.3917451056518725,
+    "dead_feature_fraction": 0.0859375,
+    "feature_density": 0.0625,
+    "mean_feature_activation": 0.07607264816761017
+  },
+  "test": {
+    "loss": 0.7851348519325256,
+    "recon_mse": 0.7851275205612183,
+    "l1": 0.07351195812225342,
+    "active_features_per_sample": 8.0,
+    "recon_cosine": 0.38465336124811855,
+    "dead_feature_fraction": 0.09375,
+    "feature_density": 0.0625,
+    "mean_feature_activation": 0.07351195812225342
+  }
+}

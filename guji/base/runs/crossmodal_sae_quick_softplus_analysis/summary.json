@@ -1,0 +1,183 @@
+{
+  "num_samples": 448,
+  "feature_dim": 128,
+  "code_cosine": 0.05803559197478795,
+  "active_recall": 0.07393973214285714,
+  "active_precision": 0.07393973214285714,
+  "recon_cosine": 0.023219420793923615,
+  "pred_active_per_sample": 8.0,
+  "target_active_per_sample": 8.0,
+  "by_position": {
+    "-1": {
+      "count": 64,
+      "code_cosine": 0.11712571675889194,
+      "active_recall": 0.111328125,
+      "active_precision": 0.111328125,
+      "recon_cosine": 0.0165215942543
+    },
+    "0": {
+      "count": 64,
+      "code_cosine": 0.051893555268179625,
+      "active_recall": 0.080078125,
+      "active_precision": 0.080078125,
+      "recon_cosine": 0.028827001828176435
+    },
+    "1": {
+      "count": 64,
+      "code_cosine": 0.031010663136839867,
+      "active_recall": 0.048828125,
+      "active_precision": 0.048828125,
+      "recon_cosine": 0.03904398711165413
+    },
+    "2": {
+      "count": 64,
+      "code_cosine": 0.05421272572129965,
+      "active_recall": 0.06640625,
+      "active_precision": 0.06640625,
+      "recon_cosine": -0.012834867928177118
+    },
+    "3": {
+      "count": 64,
+      "code_cosine": 0.03951692074770108,
+      "active_recall": 0.060546875,
+      "active_precision": 0.060546875,
+      "recon_cosine": 0.04631246332428418
+    },
+    "4": {
+      "count": 64,
+      "code_cosine": 0.05353545065736398,
+      "active_recall": 0.07421875,
+      "active_precision": 0.07421875,
+      "recon_cosine": 0.0392420469870558
+    },
+    "5": {
+      "count": 64,
+      "code_cosine": 0.058954111533239484,
+      "active_recall": 0.076171875,
+      "active_precision": 0.076171875,
+      "recon_cosine": 0.005423719980171882
+    }
+  },
+  "largest_feature_count_gaps": [
+    {
+      "feature": 22,
+      "pred_active": 448,
+      "target_active": 4,
+      "activation_gap": 444
+    },
+    {
+      "feature": 51,
+      "pred_active": 350,
+      "target_active": 5,
+      "activation_gap": 345
+    },
+    {
+      "feature": 64,
+      "pred_active": 326,
+      "target_active": 13,
+      "activation_gap": 313
+    },
+    {
+      "feature": 95,
+      "pred_active": 300,
+      "target_active": 14,
+      "activation_gap": 286
+    },
+    {
+      "feature": 100,
+      "pred_active": 249,
+      "target_active": 13,
+      "activation_gap": 236
+    },
+    {
+      "feature": 75,
+      "pred_active": 234,
+      "target_active": 40,
+      "activation_gap": 194
+    },
+    {
+      "feature": 54,
+      "pred_active": 217,
+      "target_active": 43,
+      "activation_gap": 174
+    },
+    {
+      "feature": 67,
+      "pred_active": 199,
+      "target_active": 30,
+      "activation_gap": 169
+    },
+    {
+      "feature": 72,
+      "pred_active": 128,
+      "target_active": 9,
+      "activation_gap": 119
+    },
+    {
+      "feature": 101,
+      "pred_active": 122,
+      "target_active": 37,
+      "activation_gap": 85
+    },
+    {
+      "feature": 61,
+      "pred_active": 96,
+      "target_active": 35,
+      "activation_gap": 61
+    },
+    {
+      "feature": 3,
+      "pred_active": 0,
+      "target_active": 58,
+      "activation_gap": -58
+    },
+    {
+      "feature": 108,
+      "pred_active": 7,
+      "target_active": 61,
+      "activation_gap": -54
+    },
+    {
+      "feature": 123,
+      "pred_active": 0,
+      "target_active": 53,
+      "activation_gap": -53
+    },
+    {
+      "feature": 34,
+      "pred_active": 86,
+      "target_active": 36,
+      "activation_gap": 50
+    },
+    {
+      "feature": 41,
+      "pred_active": 83,
+      "target_active": 34,
+      "activation_gap": 49
+    },
+    {
+      "feature": 37,
+      "pred_active": 0,
+      "target_active": 47,
+      "activation_gap": -47
+    },
+    {
+      "feature": 52,
+      "pred_active": 0,
+      "target_active": 47,
+      "activation_gap": -47
+    },
+    {
+      "feature": 92,
+      "pred_active": 0,
+      "target_active": 47,
+      "activation_gap": -47
+    },
+    {
+      "feature": 74,
+      "pred_active": 0,
+      "target_active": 46,
+      "activation_gap": -46
+    }
+  ]
+}

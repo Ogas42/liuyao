@@ -1,0 +1,85 @@
+{
+  "rules": 891,
+  "inputs": [
+    "processed_plus\\segments.jsonl",
+    "processed_plus\\support_segments.jsonl",
+    "processed_plus\\audit.jsonl"
+  ],
+  "by_source": {
+    "京氏易传（京房）": 18,
+    "增删卜易": 274,
+    "火珠林": 173,
+    "系辞": 1,
+    "黄金策": 425
+  },
+  "by_bucket": {
+    "model_ready": 884,
+    "audit": 7
+  },
+  "by_segment_type": {
+    "jingfang_hexagram": 18,
+    "qa_rule": 58,
+    "case_example": 130,
+    "divination_rule": 259,
+    "zhouyi_commentary": 1,
+    "verse_formula": 425
+  },
+  "by_polarity": {
+    "mixed": 181,
+    "adverse": 455,
+    "neutral": 178,
+    "beneficial": 77
+  },
+  "by_rule_family": {
+    "hua_jin_tui": 22,
+    "sheng_ke_chong_he": 672,
+    "kong_wang": 92,
+    "hui_tou_sheng_ke": 34,
+    "mu_jue": 62,
+    "timing_yingqi": 9
+  },
+  "dynamic_tags": {
+    "advance_retreat": 25,
+    "phase_flow": 13,
+    "moving_line": 250,
+    "combine_clash": 610,
+    "growth_restraint": 409,
+    "change": 170,
+    "tomb_extinction": 113,
+    "void": 139,
+    "return_head": 34
+  },
+  "relation_tags": {
+    "jin": 19,
+    "tui": 25,
+    "sheng": 215,
+    "he": 298,
+    "xing": 120,
+    "hai": 52,
+    "chong": 249,
+    "po": 62,
+    "ke": 230,
+    "kong": 139,
+    "mu": 71,
+    "jue": 49
+  },
+  "confidence": {
+    "mean": 0.8725,
+    "min": 0.6,
+    "max": 0.95
+  },
+  "schema": {
+    "rule_id": "stable extracted rule id",
+    "rule_family": "dong_bian/hui_tou_sheng_ke/hua_jin_tui/kong_wang/mu_jue/sheng_ke_chong_he/timing_yingqi/case_evidence",
+    "source_bucket": "model_ready/support/audit",
+    "text": "sentence-level dynamic rule text",
+    "normalized_text": "simplified dynamic keywords for retrieval/model features",
+    "dynamic_tags": "moving/change/return_head/etc.",
+    "relation_tags": "sheng/ke/chong/he/etc.",
+    "conditions": "wang_xiang/xiu_qiu/xun_kong/yue_jian/ri_chen/etc.",
+    "timing_hints": "chong_kong/chong_mu/feng_zhi/feng_he/etc.",
+    "polarity": "beneficial/adverse/mixed/neutral weak label",
+    "entities": "plus parser tags copied from source segment",
+    "confidence": "heuristic extraction confidence, not model probability"
+  }
+}

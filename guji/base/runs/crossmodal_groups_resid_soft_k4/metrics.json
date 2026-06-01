@@ -1,0 +1,154 @@
+{
+  "config": {
+    "embeddings": "processed\\semantic_embeddings.npz",
+    "sae_checkpoint": "runs\\sae_topk_quick\\best_sae.pt",
+    "output_dir": "runs\\crossmodal_groups_resid_soft_k4",
+    "seed": 0,
+    "num_groups": 16,
+    "hidden_dim": 64,
+    "batch_size": 64,
+    "epochs": 100,
+    "patience": 20,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "active_weight": 0.8,
+    "active_pos_weight": 4.0,
+    "code_weight": 1.0,
+    "contrastive_weight": 0.0,
+    "target_norm": "log_quantile",
+    "target_quantile": 0.95,
+    "target_clip": 3.0,
+    "target_residual": "positive_train_mean",
+    "target_residual_floor": 0.0,
+    "pred_top_k": 4,
+    "warmup_top_k": 8,
+    "k_warmup_epochs": 30,
+    "soft_topk_epochs": 12,
+    "soft_topk_temperature": 1.0,
+    "nce_start_epoch": 20,
+    "nce_ramp_epochs": 30,
+    "nce_temperature": 0.2,
+    "position_mask_prob": 0.3,
+    "line_dropout_prob": 0.15,
+    "train_hexagrams": 48,
+    "val_hexagrams": 8,
+    "device": "cpu"
+  },
+  "best_epoch": 24,
+  "group_sizes": [
+    9,
+    7,
+    11,
+    9,
+    6,
+    10,
+    9,
+    4,
+    7,
+    9,
+    6,
+    8,
+    8,
+    8,
+    8,
+    9
+  ],
+  "target_norm": {
+    "mode": "log_quantile",
+    "quantile": 0.95,
+    "clip": 3.0,
+    "scale_min": 1.2606736421585083,
+    "scale_mean": 1.3594595193862915,
+    "scale_max": 1.4804250001907349,
+    "before": {
+      "mean": 0.5782346129417419,
+      "std": 0.8202822208404541,
+      "max": 5.3750176429748535,
+      "active_rate": 0.4073660671710968,
+      "active_per_sample": 6.517857074737549
+    },
+    "after": {
+      "mean": 0.25602883100509644,
+      "std": 0.32996681332588196,
+      "max": 1.350185751914978,
+      "active_rate": 0.4073660671710968,
+      "active_per_sample": 6.517857074737549
+    }
+  },
+  "target_residual": {
+    "mode": "positive_train_mean",
+    "floor": 0.0,
+    "train_mean_min": 0.11687623709440231,
+    "train_mean_mean": 0.26265081763267517,
+    "train_mean_max": 0.3904339075088501,
+    "before": {
+      "mean": 0.25602883100509644,
+      "std": 0.32996681332588196,
+      "max": 1.350185751914978,
+      "active_rate": 0.4073660671710968,
+      "active_per_sample": 6.517857074737549
+    },
+    "after": {
+      "mean": 0.14438892900943756,
+      "std": 0.21045459806919098,
+      "max": 1.0525693893432617,
+      "active_rate": 0.4047153890132904,
+      "active_per_sample": 6.4754462242126465
+    }
+  },
+  "splits": {
+    "train_samples": 336,
+    "val_samples": 56,
+    "test_samples": 56
+  },
+  "train": {
+    "loss": 1.0008482734362285,
+    "active_bce": 1.1746604442596436,
+    "code_mse": 0.06111990536252657,
+    "contrastive": 3.7194925944010415,
+    "contrastive_scale": 0.0,
+    "code_cosine": 0.44518738985061646,
+    "active_recall": 0.39036769171555835,
+    "active_precision": 0.623046875,
+    "pred_active": 4.0
+  },
+  "val": {
+    "loss": 1.090071201324463,
+    "active_bce": 1.3070480823516846,
+    "code_mse": 0.04443274065852165,
+    "contrastive": 4.353454113006592,
+    "contrastive_scale": 0.0,
+    "code_cosine": 0.34660401940345764,
+    "active_recall": 0.3023596704006195,
+    "active_precision": 0.4732142984867096,
+    "pred_active": 4.0
+  },
+  "test": {
+    "loss": 1.0919086933135986,
+    "active_bce": 1.3124393224716187,
+    "code_mse": 0.04195725545287132,
+    "contrastive": 4.246568202972412,
+    "contrastive_scale": 0.0,
+    "code_cosine": 0.33924752473831177,
+    "active_recall": 0.2960672080516815,
+    "active_precision": 0.4732142984867096,
+    "pred_active": 4.0
+  },
+  "baselines": {
+    "val": {
+      "mean_code_mse": 0.04273463413119316,
+      "mean_code_cosine": 0.3280181288719177,
+      "mean_active_recall": 0.30614370107650757
+    },
+    "test": {
+      "mean_code_mse": 0.040590550750494,
+      "mean_code_cosine": 0.299116313457489,
+      "mean_active_recall": 0.28148385882377625
+    }
+  },
+  "deltas": {
+    "test_code_cosine_minus_mean": 0.040131211280822754,
+    "test_code_mse_minus_mean": 0.0013667047023773193,
+    "test_active_recall_minus_mean": 0.014583349227905273
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "accuracy": 0.3984375,
+  "final_loss": 1.4793758392333984,
+  "steps": 200,
+  "num_samples": 384,
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "note": "Training-set linear probe over yao_ci latent means."
+}

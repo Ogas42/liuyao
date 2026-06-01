@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "num_samples": 448,
+  "latent_dim": 8,
+  "checkpoint": "runs\\smoke\\best_model.pt",
+  "embeddings": "processed\\semantic_embeddings.npz"
+}

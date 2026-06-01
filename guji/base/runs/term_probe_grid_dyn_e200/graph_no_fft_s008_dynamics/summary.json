@@ -1,0 +1,536 @@
+{
+  "checkpoint": "runs\\term_probe_grid_dyn_e200\\graph_no_fft_s008\\best_term_probe.pt",
+  "terms": [
+    {
+      "id": "ji",
+      "label": "吉"
+    },
+    {
+      "id": "xiong",
+      "label": "凶"
+    },
+    {
+      "id": "hui",
+      "label": "悔"
+    },
+    {
+      "id": "lin",
+      "label": "吝"
+    },
+    {
+      "id": "wu_jiu",
+      "label": "无咎/無咎"
+    },
+    {
+      "id": "jiu_any",
+      "label": "咎"
+    },
+    {
+      "id": "li",
+      "label": "利"
+    },
+    {
+      "id": "bu_li",
+      "label": "不利"
+    },
+    {
+      "id": "zhen",
+      "label": "貞/贞"
+    },
+    {
+      "id": "li_zhen",
+      "label": "利貞/利贞"
+    },
+    {
+      "id": "li_strict",
+      "label": "厲/厉"
+    },
+    {
+      "id": "fu",
+      "label": "孚"
+    },
+    {
+      "id": "zheng",
+      "label": "征"
+    },
+    {
+      "id": "heng",
+      "label": "亨"
+    },
+    {
+      "id": "auspicious",
+      "label": "吉利總軸"
+    },
+    {
+      "id": "adverse",
+      "label": "凶咎總軸"
+    }
+  ],
+  "line_position_semantics": [
+    {
+      "position": 1,
+      "samples": 64,
+      "auspicious": 0.5807,
+      "adverse": 0.2871,
+      "ji": 0.2539,
+      "xiong": 0.1399,
+      "wu_jiu": 0.2795,
+      "hui": 0.0697,
+      "lin": 0.0429,
+      "li": 0.0794,
+      "zhen": 0.1865,
+      "heng": 0.0274
+    },
+    {
+      "position": 2,
+      "samples": 64,
+      "auspicious": 0.6308,
+      "adverse": 0.2756,
+      "ji": 0.4859,
+      "xiong": 0.0924,
+      "wu_jiu": 0.1724,
+      "hui": 0.0705,
+      "lin": 0.0142,
+      "li": 0.1416,
+      "zhen": 0.2687,
+      "heng": 0.0262
+    },
+    {
+      "position": 3,
+      "samples": 64,
+      "auspicious": 0.4513,
+      "adverse": 0.4904,
+      "ji": 0.1298,
+      "xiong": 0.1962,
+      "wu_jiu": 0.2271,
+      "hui": 0.0885,
+      "lin": 0.1277,
+      "li": 0.1673,
+      "zhen": 0.153,
+      "heng": 0.0182
+    },
+    {
+      "position": 4,
+      "samples": 64,
+      "auspicious": 0.5905,
+      "adverse": 0.3426,
+      "ji": 0.272,
+      "xiong": 0.0784,
+      "wu_jiu": 0.2712,
+      "hui": 0.1218,
+      "lin": 0.0806,
+      "li": 0.0752,
+      "zhen": 0.2062,
+      "heng": 0.0067
+    },
+    {
+      "position": 5,
+      "samples": 64,
+      "auspicious": 0.7043,
+      "adverse": 0.3023,
+      "ji": 0.2961,
+      "xiong": 0.0722,
+      "wu_jiu": 0.256,
+      "hui": 0.109,
+      "lin": 0.0483,
+      "li": 0.1485,
+      "zhen": 0.1997,
+      "heng": 0.0061
+    },
+    {
+      "position": 6,
+      "samples": 64,
+      "auspicious": 0.5718,
+      "adverse": 0.4001,
+      "ji": 0.231,
+      "xiong": 0.1742,
+      "wu_jiu": 0.2484,
+      "hui": 0.0496,
+      "lin": 0.0475,
+      "li": 0.238,
+      "zhen": 0.1618,
+      "heng": 0.0225
+    }
+  ],
+  "transition_dynamics": {
+    "edges": 384,
+    "groups": [
+      {
+        "line_stage": "lower_emergence",
+        "direction": "yang_to_yin",
+        "edges": 64,
+        "line_delta_l1_mean": 0.0544,
+        "line_delta_l2_mean": 0.0202,
+        "delta_auspicious_mean": 0.0017,
+        "delta_adverse_mean": -0.0059,
+        "delta_ji_mean": 0.0087,
+        "delta_xiong_mean": -0.0006,
+        "delta_wu_jiu_mean": -0.0039,
+        "delta_hui_mean": -0.0013,
+        "delta_lin_mean": 0.001,
+        "delta_li_mean": 0.0007,
+        "delta_zhen_mean": -0.0023,
+        "delta_heng_mean": -0.0015
+      },
+      {
+        "line_stage": "lower_emergence",
+        "direction": "yin_to_yang",
+        "edges": 64,
+        "line_delta_l1_mean": 0.0544,
+        "line_delta_l2_mean": 0.0202,
+        "delta_auspicious_mean": -0.0017,
+        "delta_adverse_mean": 0.0059,
+        "delta_ji_mean": -0.0087,
+        "delta_xiong_mean": 0.0006,
+        "delta_wu_jiu_mean": 0.0039,
+        "delta_hui_mean": 0.0013,
+        "delta_lin_mean": -0.001,
+        "delta_li_mean": -0.0007,
+        "delta_zhen_mean": 0.0023,
+        "delta_heng_mean": 0.0015
+      },
+      {
+        "line_stage": "middle_process",
+        "direction": "yang_to_yin",
+        "edges": 64,
+        "line_delta_l1_mean": 0.0624,
+        "line_delta_l2_mean": 0.0287,
+        "delta_auspicious_mean": 0.0032,
+        "delta_adverse_mean": -0.0256,
+        "delta_ji_mean": -0.001,
+        "delta_xiong_mean": -0.0045,
+        "delta_wu_jiu_mean": 0.0035,
+        "delta_hui_mean": -0.004,
+        "delta_lin_mean": 0.0045,
+        "delta_li_mean": -0.0012,
+        "delta_zhen_mean": -0.0018,
+        "delta_heng_mean": -0.001
+      },
+      {
+        "line_stage": "middle_process",
+        "direction": "yin_to_yang",
+        "edges": 64,
+        "line_delta_l1_mean": 0.0624,
+        "line_delta_l2_mean": 0.0287,
+        "delta_auspicious_mean": -0.0032,
+        "delta_adverse_mean": 0.0256,
+        "delta_ji_mean": 0.001,
+        "delta_xiong_mean": 0.0045,
+        "delta_wu_jiu_mean": -0.0035,
+        "delta_hui_mean": 0.004,
+        "delta_lin_mean": -0.0045,
+        "delta_li_mean": 0.0012,
+        "delta_zhen_mean": 0.0018,
+        "delta_heng_mean": 0.001
+      },
+      {
+        "line_stage": "upper_completion",
+        "direction": "yang_to_yin",
+        "edges": 64,
+        "line_delta_l1_mean": 0.0807,
+        "line_delta_l2_mean": 0.036,
+        "delta_auspicious_mean": 0.0106,
+        "delta_adverse_mean": -0.031,
+        "delta_ji_mean": 0.0051,
+        "delta_xiong_mean": -0.007,
+        "delta_wu_jiu_mean": 0.0031,
+        "delta_hui_mean": -0.0021,
+        "delta_lin_mean": 0.0011,
+        "delta_li_mean": 0.0031,
+        "delta_zhen_mean": 0.0004,
+        "delta_heng_mean": -0.0001
+      },
+      {
+        "line_stage": "upper_completion",
+        "direction": "yin_to_yang",
+        "edges": 64,
+        "line_delta_l1_mean": 0.0807,
+        "line_delta_l2_mean": 0.036,
+        "delta_auspicious_mean": -0.0106,
+        "delta_adverse_mean": 0.031,
+        "delta_ji_mean": -0.0051,
+        "delta_xiong_mean": 0.007,
+        "delta_wu_jiu_mean": -0.0031,
+        "delta_hui_mean": 0.0021,
+        "delta_lin_mean": -0.0011,
+        "delta_li_mean": -0.0031,
+        "delta_zhen_mean": -0.0004,
+        "delta_heng_mean": 0.0001
+      }
+    ],
+    "target_line_text_label_micro": {
+      "precision": 0.3585,
+      "recall": 0.5814,
+      "f1": 0.4435
+    }
+  },
+  "hierarchy": {
+    "full_vs_lower_upper_mean_centered_cosine": 0.8574,
+    "full_vs_mutual_centered_cosine": 0.6928,
+    "full_vs_random_centered_cosine": 0.1626,
+    "examples_top_parts": [
+      {
+        "key": "111111",
+        "name": "乾",
+        "lower_key": "111111",
+        "lower_name": "乾",
+        "upper_key": "111111",
+        "upper_name": "乾",
+        "mutual_key": "111111",
+        "mutual_name": "乾",
+        "centered_cosine_parts": 1.0,
+        "centered_cosine_mutual": 1.0,
+        "centered_cosine_random": 0.927
+      },
+      {
+        "key": "000000",
+        "name": "坤",
+        "lower_key": "000000",
+        "lower_name": "坤",
+        "upper_key": "000000",
+        "upper_name": "坤",
+        "mutual_key": "000000",
+        "mutual_name": "坤",
+        "centered_cosine_parts": 1.0,
+        "centered_cosine_mutual": 1.0,
+        "centered_cosine_random": 0.9796
+      },
+      {
+        "key": "010010",
+        "name": "坎",
+        "lower_key": "010010",
+        "lower_name": "坎",
+        "upper_key": "010010",
+        "upper_name": "坎",
+        "mutual_key": "100001",
+        "mutual_name": "頤",
+        "centered_cosine_parts": 1.0,
+        "centered_cosine_mutual": 0.997,
+        "centered_cosine_random": 0.4693
+      },
+      {
+        "key": "101101",
+        "name": "離",
+        "lower_key": "101101",
+        "lower_name": "離",
+        "upper_key": "101101",
+        "upper_name": "離",
+        "mutual_key": "011110",
+        "mutual_name": "大過",
+        "centered_cosine_parts": 1.0,
+        "centered_cosine_mutual": 0.9975,
+        "centered_cosine_random": 0.2189
+      },
+      {
+        "key": "100100",
+        "name": "震",
+        "lower_key": "100100",
+        "lower_name": "震",
+        "upper_key": "100100",
+        "upper_name": "震",
+        "mutual_key": "001010",
+        "mutual_name": "蹇",
+        "centered_cosine_parts": 1.0,
+        "centered_cosine_mutual": 0.9986,
+        "centered_cosine_random": 0.9908
+      },
+      {
+        "key": "001001",
+        "name": "艮",
+        "lower_key": "001001",
+        "lower_name": "艮",
+        "upper_key": "001001",
+        "upper_name": "艮",
+        "mutual_key": "010100",
+        "mutual_name": "解",
+        "centered_cosine_parts": 1.0,
+        "centered_cosine_mutual": 0.9981,
+        "centered_cosine_random": -0.3298
+      },
+      {
+        "key": "011011",
+        "name": "巽",
+        "lower_key": "011011",
+        "lower_name": "巽",
+        "upper_key": "011011",
+        "upper_name": "巽",
+        "mutual_key": "110101",
+        "mutual_name": "睽",
+        "centered_cosine_parts": 1.0,
+        "centered_cosine_mutual": 0.9956,
+        "centered_cosine_random": 0.6336
+      },
+      {
+        "key": "110110",
+        "name": "兌",
+        "lower_key": "110110",
+        "lower_name": "兌",
+        "upper_key": "110110",
+        "upper_name": "兌",
+        "mutual_key": "101011",
+        "mutual_name": "家人",
+        "centered_cosine_parts": 1.0,
+        "centered_cosine_mutual": 0.998,
+        "centered_cosine_random": 0.9977
+      },
+      {
+        "key": "000010",
+        "name": "比",
+        "lower_key": "000000",
+        "lower_name": "坤",
+        "upper_key": "010010",
+        "upper_name": "坎",
+        "mutual_key": "000001",
+        "mutual_name": "剝",
+        "centered_cosine_parts": 0.9999,
+        "centered_cosine_mutual": 0.9999,
+        "centered_cosine_random": 0.6427
+      },
+      {
+        "key": "000001",
+        "name": "剝",
+        "lower_key": "000000",
+        "lower_name": "坤",
+        "upper_key": "001001",
+        "upper_name": "艮",
+        "mutual_key": "000000",
+        "mutual_name": "坤",
+        "centered_cosine_parts": 0.9999,
+        "centered_cosine_mutual": 0.9986,
+        "centered_cosine_random": 0.7971
+      }
+    ],
+    "examples_low_parts": [
+      {
+        "key": "111000",
+        "name": "泰",
+        "lower_key": "111111",
+        "lower_name": "乾",
+        "upper_key": "000000",
+        "upper_name": "坤",
+        "mutual_key": "110100",
+        "mutual_name": "歸妹",
+        "centered_cosine_parts": -0.9056,
+        "centered_cosine_mutual": 0.997,
+        "centered_cosine_random": -0.1093
+      },
+      {
+        "key": "000111",
+        "name": "否",
+        "lower_key": "000000",
+        "lower_name": "坤",
+        "upper_key": "111111",
+        "upper_name": "乾",
+        "mutual_key": "001011",
+        "mutual_name": "漸",
+        "centered_cosine_parts": -0.7996,
+        "centered_cosine_mutual": 0.9811,
+        "centered_cosine_random": 0.5871
+      },
+      {
+        "key": "100011",
+        "name": "益",
+        "lower_key": "100100",
+        "lower_name": "震",
+        "upper_key": "011011",
+        "upper_name": "巽",
+        "mutual_key": "000001",
+        "mutual_name": "剝",
+        "centered_cosine_parts": 0.2858,
+        "centered_cosine_mutual": 0.7971,
+        "centered_cosine_random": 0.7979
+      },
+      {
+        "key": "110001",
+        "name": "損",
+        "lower_key": "110110",
+        "lower_name": "兌",
+        "upper_key": "001001",
+        "upper_name": "艮",
+        "mutual_key": "100000",
+        "mutual_name": "復",
+        "centered_cosine_parts": 0.4125,
+        "centered_cosine_mutual": 0.6472,
+        "centered_cosine_random": 0.7046
+      },
+      {
+        "key": "010011",
+        "name": "渙",
+        "lower_key": "010010",
+        "lower_name": "坎",
+        "upper_key": "011011",
+        "upper_name": "巽",
+        "mutual_key": "100001",
+        "mutual_name": "頤",
+        "centered_cosine_parts": 0.4436,
+        "centered_cosine_mutual": 0.4061,
+        "centered_cosine_random": 0.9674
+      },
+      {
+        "key": "110010",
+        "name": "節",
+        "lower_key": "110110",
+        "lower_name": "兌",
+        "upper_key": "010010",
+        "upper_name": "坎",
+        "mutual_key": "100001",
+        "mutual_name": "頤",
+        "centered_cosine_parts": 0.6036,
+        "centered_cosine_mutual": 0.0545,
+        "centered_cosine_random": 0.0758
+      },
+      {
+        "key": "100110",
+        "name": "隨",
+        "lower_key": "100100",
+        "lower_name": "震",
+        "upper_key": "110110",
+        "upper_name": "兌",
+        "mutual_key": "001011",
+        "mutual_name": "漸",
+        "centered_cosine_parts": 0.6483,
+        "centered_cosine_mutual": 0.9218,
+        "centered_cosine_random": -0.4072
+      },
+      {
+        "key": "101100",
+        "name": "豐",
+        "lower_key": "101101",
+        "lower_name": "離",
+        "upper_key": "100100",
+        "upper_name": "震",
+        "mutual_key": "011110",
+        "mutual_name": "大過",
+        "centered_cosine_parts": 0.7845,
+        "centered_cosine_mutual": -0.0318,
+        "centered_cosine_random": 0.0859
+      },
+      {
+        "key": "011001",
+        "name": "蠱",
+        "lower_key": "011011",
+        "lower_name": "巽",
+        "upper_key": "001001",
+        "upper_name": "艮",
+        "mutual_key": "110100",
+        "mutual_name": "歸妹",
+        "centered_cosine_parts": 0.7887,
+        "centered_cosine_mutual": 0.909,
+        "centered_cosine_random": 0.969
+      },
+      {
+        "key": "011100",
+        "name": "恆",
+        "lower_key": "011011",
+        "lower_name": "巽",
+        "upper_key": "100100",
+        "upper_name": "震",
+        "mutual_key": "111110",
+        "mutual_name": "夬",
+        "centered_cosine_parts": 0.7925,
+        "centered_cosine_mutual": 0.474,
+        "centered_cosine_random": 0.7528
+      }
+    ]
+  }
+}

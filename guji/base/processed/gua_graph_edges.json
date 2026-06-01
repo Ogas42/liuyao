@@ -1,0 +1,3650 @@
+[
+  {
+    "source_key": "111111",
+    "target_key": "011111",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111111",
+    "target_key": "101111",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111111",
+    "target_key": "110111",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111111",
+    "target_key": "111011",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111111",
+    "target_key": "111101",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111111",
+    "target_key": "111110",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111111",
+    "target_key": "000000",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "111111",
+    "target_key": "111111",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "111111",
+    "target_key": "111111",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "000000",
+    "target_key": "100000",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000000",
+    "target_key": "010000",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000000",
+    "target_key": "001000",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000000",
+    "target_key": "000100",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000000",
+    "target_key": "000010",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000000",
+    "target_key": "000001",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000000",
+    "target_key": "111111",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "000000",
+    "target_key": "000000",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "000000",
+    "target_key": "000000",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "100010",
+    "target_key": "000010",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100010",
+    "target_key": "110010",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100010",
+    "target_key": "101010",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100010",
+    "target_key": "100110",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100010",
+    "target_key": "100000",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100010",
+    "target_key": "100011",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100010",
+    "target_key": "011101",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "100010",
+    "target_key": "010001",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "100010",
+    "target_key": "000001",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "010001",
+    "target_key": "110001",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010001",
+    "target_key": "000001",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010001",
+    "target_key": "011001",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010001",
+    "target_key": "010101",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010001",
+    "target_key": "010011",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010001",
+    "target_key": "010000",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010001",
+    "target_key": "101110",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "010001",
+    "target_key": "100010",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "010001",
+    "target_key": "100000",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "111010",
+    "target_key": "011010",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111010",
+    "target_key": "101010",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111010",
+    "target_key": "110010",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111010",
+    "target_key": "111110",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "111010",
+    "target_key": "111000",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111010",
+    "target_key": "111011",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "111010",
+    "target_key": "000101",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "111010",
+    "target_key": "010111",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "111010",
+    "target_key": "110101",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "010111",
+    "target_key": "110111",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010111",
+    "target_key": "000111",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010111",
+    "target_key": "011111",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010111",
+    "target_key": "010011",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010111",
+    "target_key": "010101",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010111",
+    "target_key": "010110",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010111",
+    "target_key": "101000",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "010111",
+    "target_key": "111010",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "010111",
+    "target_key": "101011",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "010000",
+    "target_key": "110000",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010000",
+    "target_key": "000000",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010000",
+    "target_key": "011000",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010000",
+    "target_key": "010100",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010000",
+    "target_key": "010010",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010000",
+    "target_key": "010001",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010000",
+    "target_key": "101111",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "010000",
+    "target_key": "000010",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "010000",
+    "target_key": "100000",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "000010",
+    "target_key": "100010",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000010",
+    "target_key": "010010",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000010",
+    "target_key": "001010",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000010",
+    "target_key": "000110",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000010",
+    "target_key": "000000",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "000010",
+    "target_key": "000011",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000010",
+    "target_key": "111101",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "000010",
+    "target_key": "010000",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "000010",
+    "target_key": "000001",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "111011",
+    "target_key": "011011",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111011",
+    "target_key": "101011",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111011",
+    "target_key": "110011",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111011",
+    "target_key": "111111",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "111011",
+    "target_key": "111001",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111011",
+    "target_key": "111010",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111011",
+    "target_key": "000100",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "111011",
+    "target_key": "110111",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "111011",
+    "target_key": "110101",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "110111",
+    "target_key": "010111",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110111",
+    "target_key": "100111",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110111",
+    "target_key": "111111",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110111",
+    "target_key": "110011",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110111",
+    "target_key": "110101",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110111",
+    "target_key": "110110",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110111",
+    "target_key": "001000",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "110111",
+    "target_key": "111011",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "110111",
+    "target_key": "101011",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "111000",
+    "target_key": "011000",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111000",
+    "target_key": "101000",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111000",
+    "target_key": "110000",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111000",
+    "target_key": "111100",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "111000",
+    "target_key": "111010",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "111000",
+    "target_key": "111001",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "111000",
+    "target_key": "000111",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "111000",
+    "target_key": "000111",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "111000",
+    "target_key": "110100",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "000111",
+    "target_key": "100111",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000111",
+    "target_key": "010111",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000111",
+    "target_key": "001111",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000111",
+    "target_key": "000011",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "000111",
+    "target_key": "000101",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "000111",
+    "target_key": "000110",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "000111",
+    "target_key": "111000",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "000111",
+    "target_key": "111000",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "000111",
+    "target_key": "001011",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "101111",
+    "target_key": "001111",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101111",
+    "target_key": "111111",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101111",
+    "target_key": "100111",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101111",
+    "target_key": "101011",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101111",
+    "target_key": "101101",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101111",
+    "target_key": "101110",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101111",
+    "target_key": "010000",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "101111",
+    "target_key": "111101",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "101111",
+    "target_key": "011111",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "111101",
+    "target_key": "011101",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111101",
+    "target_key": "101101",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111101",
+    "target_key": "110101",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111101",
+    "target_key": "111001",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111101",
+    "target_key": "111111",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "111101",
+    "target_key": "111100",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111101",
+    "target_key": "000010",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "111101",
+    "target_key": "101111",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "111101",
+    "target_key": "111110",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "001000",
+    "target_key": "101000",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001000",
+    "target_key": "011000",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001000",
+    "target_key": "000000",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001000",
+    "target_key": "001100",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001000",
+    "target_key": "001010",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001000",
+    "target_key": "001001",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001000",
+    "target_key": "110111",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "001000",
+    "target_key": "000100",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "001000",
+    "target_key": "010100",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "000100",
+    "target_key": "100100",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000100",
+    "target_key": "010100",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000100",
+    "target_key": "001100",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000100",
+    "target_key": "000000",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "000100",
+    "target_key": "000110",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000100",
+    "target_key": "000101",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000100",
+    "target_key": "111011",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "000100",
+    "target_key": "001000",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "000100",
+    "target_key": "001010",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "100110",
+    "target_key": "000110",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100110",
+    "target_key": "110110",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100110",
+    "target_key": "101110",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100110",
+    "target_key": "100010",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100110",
+    "target_key": "100100",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100110",
+    "target_key": "100111",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100110",
+    "target_key": "011001",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "100110",
+    "target_key": "011001",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "100110",
+    "target_key": "001011",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "011001",
+    "target_key": "111001",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011001",
+    "target_key": "001001",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011001",
+    "target_key": "010001",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011001",
+    "target_key": "011101",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011001",
+    "target_key": "011011",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011001",
+    "target_key": "011000",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011001",
+    "target_key": "100110",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "011001",
+    "target_key": "100110",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "011001",
+    "target_key": "110100",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "110000",
+    "target_key": "010000",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110000",
+    "target_key": "100000",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110000",
+    "target_key": "111000",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110000",
+    "target_key": "110100",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110000",
+    "target_key": "110010",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110000",
+    "target_key": "110001",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110000",
+    "target_key": "001111",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "110000",
+    "target_key": "000011",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "110000",
+    "target_key": "100000",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "000011",
+    "target_key": "100011",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000011",
+    "target_key": "010011",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000011",
+    "target_key": "001011",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000011",
+    "target_key": "000111",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000011",
+    "target_key": "000001",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "000011",
+    "target_key": "000010",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "000011",
+    "target_key": "111100",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "000011",
+    "target_key": "110000",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "000011",
+    "target_key": "000001",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "100101",
+    "target_key": "000101",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100101",
+    "target_key": "110101",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100101",
+    "target_key": "101101",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100101",
+    "target_key": "100001",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100101",
+    "target_key": "100111",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100101",
+    "target_key": "100100",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100101",
+    "target_key": "011010",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "100101",
+    "target_key": "101001",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "100101",
+    "target_key": "001010",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "101001",
+    "target_key": "001001",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101001",
+    "target_key": "111001",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101001",
+    "target_key": "100001",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101001",
+    "target_key": "101101",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101001",
+    "target_key": "101011",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101001",
+    "target_key": "101000",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101001",
+    "target_key": "010110",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "101001",
+    "target_key": "100101",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "101001",
+    "target_key": "010100",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "000001",
+    "target_key": "100001",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000001",
+    "target_key": "010001",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000001",
+    "target_key": "001001",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000001",
+    "target_key": "000101",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000001",
+    "target_key": "000011",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000001",
+    "target_key": "000000",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "000001",
+    "target_key": "111110",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "000001",
+    "target_key": "100000",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "000001",
+    "target_key": "000000",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "100000",
+    "target_key": "000000",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100000",
+    "target_key": "110000",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100000",
+    "target_key": "101000",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100000",
+    "target_key": "100100",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100000",
+    "target_key": "100010",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100000",
+    "target_key": "100001",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100000",
+    "target_key": "011111",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "100000",
+    "target_key": "000001",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "100000",
+    "target_key": "000000",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "100111",
+    "target_key": "000111",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100111",
+    "target_key": "110111",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100111",
+    "target_key": "101111",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100111",
+    "target_key": "100011",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100111",
+    "target_key": "100101",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100111",
+    "target_key": "100110",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100111",
+    "target_key": "011000",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "100111",
+    "target_key": "111001",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "100111",
+    "target_key": "001011",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "111001",
+    "target_key": "011001",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111001",
+    "target_key": "101001",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111001",
+    "target_key": "110001",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111001",
+    "target_key": "111101",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "111001",
+    "target_key": "111011",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "111001",
+    "target_key": "111000",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111001",
+    "target_key": "000110",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "111001",
+    "target_key": "100111",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "111001",
+    "target_key": "110100",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "100001",
+    "target_key": "000001",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100001",
+    "target_key": "110001",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100001",
+    "target_key": "101001",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100001",
+    "target_key": "100101",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100001",
+    "target_key": "100011",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100001",
+    "target_key": "100000",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100001",
+    "target_key": "011110",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "100001",
+    "target_key": "100001",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "100001",
+    "target_key": "000000",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "011110",
+    "target_key": "111110",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011110",
+    "target_key": "001110",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011110",
+    "target_key": "010110",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011110",
+    "target_key": "011010",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011110",
+    "target_key": "011100",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011110",
+    "target_key": "011111",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011110",
+    "target_key": "100001",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "011110",
+    "target_key": "011110",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "011110",
+    "target_key": "111111",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "010010",
+    "target_key": "110010",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010010",
+    "target_key": "000010",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010010",
+    "target_key": "011010",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010010",
+    "target_key": "010110",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010010",
+    "target_key": "010000",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010010",
+    "target_key": "010011",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010010",
+    "target_key": "101101",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "010010",
+    "target_key": "010010",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "010010",
+    "target_key": "100001",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "101101",
+    "target_key": "001101",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101101",
+    "target_key": "111101",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101101",
+    "target_key": "100101",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101101",
+    "target_key": "101001",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101101",
+    "target_key": "101111",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101101",
+    "target_key": "101100",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101101",
+    "target_key": "010010",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "101101",
+    "target_key": "101101",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "101101",
+    "target_key": "011110",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "001110",
+    "target_key": "101110",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001110",
+    "target_key": "011110",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001110",
+    "target_key": "000110",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001110",
+    "target_key": "001010",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001110",
+    "target_key": "001100",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001110",
+    "target_key": "001111",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001110",
+    "target_key": "110001",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "001110",
+    "target_key": "011100",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "001110",
+    "target_key": "011111",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "011100",
+    "target_key": "111100",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011100",
+    "target_key": "001100",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011100",
+    "target_key": "010100",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011100",
+    "target_key": "011000",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011100",
+    "target_key": "011110",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011100",
+    "target_key": "011101",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011100",
+    "target_key": "100011",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "011100",
+    "target_key": "001110",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "011100",
+    "target_key": "111110",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "001111",
+    "target_key": "101111",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001111",
+    "target_key": "011111",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001111",
+    "target_key": "000111",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001111",
+    "target_key": "001011",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001111",
+    "target_key": "001101",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001111",
+    "target_key": "001110",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001111",
+    "target_key": "110000",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "001111",
+    "target_key": "111100",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "001111",
+    "target_key": "011111",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "111100",
+    "target_key": "011100",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111100",
+    "target_key": "101100",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111100",
+    "target_key": "110100",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111100",
+    "target_key": "111000",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111100",
+    "target_key": "111110",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "111100",
+    "target_key": "111101",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "111100",
+    "target_key": "000011",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "111100",
+    "target_key": "001111",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "111100",
+    "target_key": "111110",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "000101",
+    "target_key": "100101",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000101",
+    "target_key": "010101",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000101",
+    "target_key": "001101",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000101",
+    "target_key": "000001",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "000101",
+    "target_key": "000111",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000101",
+    "target_key": "000100",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "000101",
+    "target_key": "111010",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "000101",
+    "target_key": "101000",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "000101",
+    "target_key": "001010",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "101000",
+    "target_key": "001000",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101000",
+    "target_key": "111000",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101000",
+    "target_key": "100000",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101000",
+    "target_key": "101100",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101000",
+    "target_key": "101010",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101000",
+    "target_key": "101001",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101000",
+    "target_key": "010111",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "101000",
+    "target_key": "000101",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "101000",
+    "target_key": "010100",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "101011",
+    "target_key": "001011",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101011",
+    "target_key": "111011",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101011",
+    "target_key": "100011",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101011",
+    "target_key": "101111",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101011",
+    "target_key": "101001",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101011",
+    "target_key": "101010",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101011",
+    "target_key": "010100",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "101011",
+    "target_key": "110101",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "101011",
+    "target_key": "010101",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "110101",
+    "target_key": "010101",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110101",
+    "target_key": "100101",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110101",
+    "target_key": "111101",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110101",
+    "target_key": "110001",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110101",
+    "target_key": "110111",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110101",
+    "target_key": "110100",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110101",
+    "target_key": "001010",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "110101",
+    "target_key": "101011",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "110101",
+    "target_key": "101010",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "001010",
+    "target_key": "101010",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001010",
+    "target_key": "011010",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001010",
+    "target_key": "000010",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001010",
+    "target_key": "001110",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001010",
+    "target_key": "001000",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001010",
+    "target_key": "001011",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001010",
+    "target_key": "110101",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "001010",
+    "target_key": "010100",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "001010",
+    "target_key": "010101",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "010100",
+    "target_key": "110100",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010100",
+    "target_key": "000100",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010100",
+    "target_key": "011100",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010100",
+    "target_key": "010000",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010100",
+    "target_key": "010110",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010100",
+    "target_key": "010101",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010100",
+    "target_key": "101011",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "010100",
+    "target_key": "001010",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "010100",
+    "target_key": "101010",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "110001",
+    "target_key": "010001",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110001",
+    "target_key": "100001",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110001",
+    "target_key": "111001",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110001",
+    "target_key": "110101",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110001",
+    "target_key": "110011",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110001",
+    "target_key": "110000",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110001",
+    "target_key": "001110",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "110001",
+    "target_key": "100011",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "110001",
+    "target_key": "100000",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "100011",
+    "target_key": "000011",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100011",
+    "target_key": "110011",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100011",
+    "target_key": "101011",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100011",
+    "target_key": "100111",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100011",
+    "target_key": "100001",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100011",
+    "target_key": "100010",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100011",
+    "target_key": "011100",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "100011",
+    "target_key": "110001",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "100011",
+    "target_key": "000001",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "111110",
+    "target_key": "011110",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111110",
+    "target_key": "101110",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111110",
+    "target_key": "110110",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111110",
+    "target_key": "111010",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111110",
+    "target_key": "111100",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "111110",
+    "target_key": "111111",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "111110",
+    "target_key": "000001",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "111110",
+    "target_key": "011111",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "111110",
+    "target_key": "111111",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "011111",
+    "target_key": "111111",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011111",
+    "target_key": "001111",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011111",
+    "target_key": "010111",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011111",
+    "target_key": "011011",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011111",
+    "target_key": "011101",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011111",
+    "target_key": "011110",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011111",
+    "target_key": "100000",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "011111",
+    "target_key": "111110",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "011111",
+    "target_key": "111111",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "000110",
+    "target_key": "100110",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000110",
+    "target_key": "010110",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000110",
+    "target_key": "001110",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000110",
+    "target_key": "000010",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "000110",
+    "target_key": "000100",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "000110",
+    "target_key": "000111",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "000110",
+    "target_key": "111001",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "000110",
+    "target_key": "011000",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "000110",
+    "target_key": "001011",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "011000",
+    "target_key": "111000",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011000",
+    "target_key": "001000",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011000",
+    "target_key": "010000",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011000",
+    "target_key": "011100",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011000",
+    "target_key": "011010",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011000",
+    "target_key": "011001",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011000",
+    "target_key": "100111",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "011000",
+    "target_key": "000110",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "011000",
+    "target_key": "110100",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "010110",
+    "target_key": "110110",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010110",
+    "target_key": "000110",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010110",
+    "target_key": "011110",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010110",
+    "target_key": "010010",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010110",
+    "target_key": "010100",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010110",
+    "target_key": "010111",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010110",
+    "target_key": "101001",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "010110",
+    "target_key": "011010",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "010110",
+    "target_key": "101011",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "011010",
+    "target_key": "111010",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011010",
+    "target_key": "001010",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011010",
+    "target_key": "010010",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011010",
+    "target_key": "011110",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011010",
+    "target_key": "011000",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011010",
+    "target_key": "011011",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011010",
+    "target_key": "100101",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "011010",
+    "target_key": "010110",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "011010",
+    "target_key": "110101",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "101110",
+    "target_key": "001110",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101110",
+    "target_key": "111110",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101110",
+    "target_key": "100110",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101110",
+    "target_key": "101010",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101110",
+    "target_key": "101100",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101110",
+    "target_key": "101111",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101110",
+    "target_key": "010001",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "101110",
+    "target_key": "011101",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "101110",
+    "target_key": "011111",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "011101",
+    "target_key": "111101",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011101",
+    "target_key": "001101",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011101",
+    "target_key": "010101",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011101",
+    "target_key": "011001",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011101",
+    "target_key": "011111",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011101",
+    "target_key": "011100",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011101",
+    "target_key": "100010",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "011101",
+    "target_key": "101110",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "011101",
+    "target_key": "111110",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "100100",
+    "target_key": "000100",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100100",
+    "target_key": "110100",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100100",
+    "target_key": "101100",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100100",
+    "target_key": "100000",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "100100",
+    "target_key": "100110",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100100",
+    "target_key": "100101",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "100100",
+    "target_key": "011011",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "100100",
+    "target_key": "001001",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "100100",
+    "target_key": "001010",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "001001",
+    "target_key": "101001",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001001",
+    "target_key": "011001",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001001",
+    "target_key": "000001",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001001",
+    "target_key": "001101",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001001",
+    "target_key": "001011",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001001",
+    "target_key": "001000",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001001",
+    "target_key": "110110",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "001001",
+    "target_key": "100100",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "001001",
+    "target_key": "010100",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "001011",
+    "target_key": "101011",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001011",
+    "target_key": "011011",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001011",
+    "target_key": "000011",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001011",
+    "target_key": "001111",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001011",
+    "target_key": "001001",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001011",
+    "target_key": "001010",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001011",
+    "target_key": "110100",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "001011",
+    "target_key": "110100",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "001011",
+    "target_key": "010101",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "110100",
+    "target_key": "010100",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110100",
+    "target_key": "100100",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110100",
+    "target_key": "111100",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110100",
+    "target_key": "110000",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110100",
+    "target_key": "110110",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110100",
+    "target_key": "110101",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110100",
+    "target_key": "001011",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "110100",
+    "target_key": "001011",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "110100",
+    "target_key": "101010",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "101100",
+    "target_key": "001100",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101100",
+    "target_key": "111100",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101100",
+    "target_key": "100100",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101100",
+    "target_key": "101000",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101100",
+    "target_key": "101110",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101100",
+    "target_key": "101101",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101100",
+    "target_key": "010011",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "101100",
+    "target_key": "001101",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "101100",
+    "target_key": "011110",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "001101",
+    "target_key": "101101",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001101",
+    "target_key": "011101",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001101",
+    "target_key": "000101",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001101",
+    "target_key": "001001",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001101",
+    "target_key": "001111",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001101",
+    "target_key": "001100",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001101",
+    "target_key": "110010",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "001101",
+    "target_key": "101100",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "001101",
+    "target_key": "011110",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "011011",
+    "target_key": "111011",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011011",
+    "target_key": "001011",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011011",
+    "target_key": "010011",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011011",
+    "target_key": "011111",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "011011",
+    "target_key": "011001",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011011",
+    "target_key": "011010",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "011011",
+    "target_key": "100100",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "011011",
+    "target_key": "110110",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "011011",
+    "target_key": "110101",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "110110",
+    "target_key": "010110",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110110",
+    "target_key": "100110",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110110",
+    "target_key": "111110",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110110",
+    "target_key": "110010",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110110",
+    "target_key": "110100",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110110",
+    "target_key": "110111",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110110",
+    "target_key": "001001",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "110110",
+    "target_key": "011011",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "110110",
+    "target_key": "101011",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "010011",
+    "target_key": "110011",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010011",
+    "target_key": "000011",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010011",
+    "target_key": "011011",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010011",
+    "target_key": "010111",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010011",
+    "target_key": "010001",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010011",
+    "target_key": "010010",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010011",
+    "target_key": "101100",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "010011",
+    "target_key": "110010",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "010011",
+    "target_key": "100001",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "110010",
+    "target_key": "010010",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110010",
+    "target_key": "100010",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110010",
+    "target_key": "111010",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110010",
+    "target_key": "110110",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110010",
+    "target_key": "110000",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110010",
+    "target_key": "110011",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110010",
+    "target_key": "001101",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "110010",
+    "target_key": "010011",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "110010",
+    "target_key": "100001",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "110011",
+    "target_key": "010011",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110011",
+    "target_key": "100011",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110011",
+    "target_key": "111011",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110011",
+    "target_key": "110111",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "110011",
+    "target_key": "110001",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110011",
+    "target_key": "110010",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "110011",
+    "target_key": "001100",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "110011",
+    "target_key": "110011",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "110011",
+    "target_key": "100001",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "001100",
+    "target_key": "101100",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001100",
+    "target_key": "011100",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001100",
+    "target_key": "000100",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001100",
+    "target_key": "001000",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "001100",
+    "target_key": "001110",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001100",
+    "target_key": "001101",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "001100",
+    "target_key": "110011",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "001100",
+    "target_key": "001100",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "001100",
+    "target_key": "011110",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "101010",
+    "target_key": "001010",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101010",
+    "target_key": "111010",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101010",
+    "target_key": "100010",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101010",
+    "target_key": "101110",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101010",
+    "target_key": "101000",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "101010",
+    "target_key": "101011",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "101010",
+    "target_key": "010101",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "101010",
+    "target_key": "010101",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "101010",
+    "target_key": "010101",
+    "relation": "mutual"
+  },
+  {
+    "source_key": "010101",
+    "target_key": "110101",
+    "relation": "line_change",
+    "position": 0,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010101",
+    "target_key": "000101",
+    "relation": "line_change",
+    "position": 1,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010101",
+    "target_key": "011101",
+    "relation": "line_change",
+    "position": 2,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010101",
+    "target_key": "010001",
+    "relation": "line_change",
+    "position": 3,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010101",
+    "target_key": "010111",
+    "relation": "line_change",
+    "position": 4,
+    "direction": "yin_to_yang"
+  },
+  {
+    "source_key": "010101",
+    "target_key": "010100",
+    "relation": "line_change",
+    "position": 5,
+    "direction": "yang_to_yin"
+  },
+  {
+    "source_key": "010101",
+    "target_key": "101010",
+    "relation": "opposite"
+  },
+  {
+    "source_key": "010101",
+    "target_key": "101010",
+    "relation": "reversed"
+  },
+  {
+    "source_key": "010101",
+    "target_key": "101010",
+    "relation": "mutual"
+  }
+]

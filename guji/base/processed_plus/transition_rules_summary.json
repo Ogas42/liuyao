@@ -1,0 +1,93 @@
+{
+  "rules": 2492,
+  "inputs": [
+    "processed_plus\\segments.jsonl",
+    "processed_plus\\support_segments.jsonl",
+    "processed_plus\\audit.jsonl"
+  ],
+  "by_source": {
+    "京氏易传（京房）": 361,
+    "增删卜易": 479,
+    "彖": 39,
+    "火珠林": 545,
+    "系辞": 74,
+    "说卦": 9,
+    "象": 34,
+    "黄金策": 951
+  },
+  "by_bucket": {
+    "model_ready": 2443,
+    "support": 31,
+    "audit": 18
+  },
+  "by_segment_type": {
+    "jingfang_hexagram": 361,
+    "qa_rule": 233,
+    "case_example": 261,
+    "divination_rule": 499,
+    "zhouyi_commentary": 156,
+    "verse_formula": 951,
+    "short_fact": 15,
+    "case_header": 16
+  },
+  "by_polarity": {
+    "neutral": 1027,
+    "mixed": 363,
+    "adverse": 780,
+    "beneficial": 322
+  },
+  "by_rule_family": {
+    "sheng_ke_chong_he": 1153,
+    "case_evidence": 381,
+    "dong_bian": 701,
+    "hua_jin_tui": 42,
+    "kong_wang": 92,
+    "hui_tou_sheng_ke": 34,
+    "timing_yingqi": 27,
+    "mu_jue": 62
+  },
+  "dynamic_tags": {
+    "growth_restraint": 1000,
+    "phase_flow": 124,
+    "change": 505,
+    "moving_line": 703,
+    "combine_clash": 722,
+    "advance_retreat": 45,
+    "tomb_extinction": 241,
+    "void": 268,
+    "return_head": 34
+  },
+  "relation_tags": {
+    "sheng": 510,
+    "hai": 67,
+    "jin": 49,
+    "tui": 51,
+    "ke": 382,
+    "xing": 130,
+    "he": 356,
+    "chong": 256,
+    "po": 87,
+    "jue": 92,
+    "kong": 268,
+    "mu": 126
+  },
+  "confidence": {
+    "mean": 0.786,
+    "min": 0.55,
+    "max": 0.95
+  },
+  "schema": {
+    "rule_id": "stable extracted rule id",
+    "rule_family": "dong_bian/hui_tou_sheng_ke/hua_jin_tui/kong_wang/mu_jue/sheng_ke_chong_he/timing_yingqi/case_evidence",
+    "source_bucket": "model_ready/support/audit",
+    "text": "sentence-level dynamic rule text",
+    "normalized_text": "simplified dynamic keywords for retrieval/model features",
+    "dynamic_tags": "moving/change/return_head/etc.",
+    "relation_tags": "sheng/ke/chong/he/etc.",
+    "conditions": "wang_xiang/xiu_qiu/xun_kong/yue_jian/ri_chen/etc.",
+    "timing_hints": "chong_kong/chong_mu/feng_zhi/feng_he/etc.",
+    "polarity": "beneficial/adverse/mixed/neutral weak label",
+    "entities": "plus parser tags copied from source segment",
+    "confidence": "heuristic extraction confidence, not model probability"
+  }
+}

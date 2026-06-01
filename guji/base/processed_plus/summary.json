@@ -1,0 +1,88 @@
+{
+  "segments": 614,
+  "support_segments": 177,
+  "audit_rows": 37,
+  "by_source": {
+    "京氏易传（京房）": 96,
+    "增删卜易": 147,
+    "彖": 64,
+    "火珠林": 96,
+    "系辞": 50,
+    "说卦": 18,
+    "象": 67,
+    "黄金策": 76
+  },
+  "by_domain": {
+    "liuyao_divination": 451,
+    "wuxing": 473,
+    "zhouyi_commentary": 334
+  },
+  "judgment_terms": {
+    "凶": 210,
+    "吉": 272,
+    "災": 30,
+    "福": 82,
+    "利": 118,
+    "咎": 24,
+    "吝": 16,
+    "悔": 20,
+    "禍": 26,
+    "亨": 47,
+    "貞": 33,
+    "有慶": 4,
+    "不利": 34,
+    "孚": 12,
+    "無咎": 7,
+    "厲": 2,
+    "征": 9,
+    "灾": 14,
+    "贞": 28,
+    "祸": 3,
+    "无咎": 31,
+    "厉": 11,
+    "有庆": 8
+  },
+  "clean_levels": {
+    "clean": 770,
+    "clean_repaired": 1,
+    "discard_below_min_chars": 15,
+    "discard_too_short": 6,
+    "diagram_or_symbolic": 4,
+    "discard_stage2_low_quality": 30,
+    "noisy_markup": 2
+  },
+  "segment_types": {
+    "jingfang_hexagram": 96,
+    "general": 2,
+    "divination_rule": 149,
+    "qa_rule": 38,
+    "case_example": 54,
+    "zhouyi_commentary": 199,
+    "verse_formula": 76
+  },
+  "support_segment_types": {
+    "hexagram_table": 78,
+    "symbolic_diagram": 9,
+    "short_fact": 64,
+    "case_header": 26
+  },
+  "input_dir": "F:\\liuyao\\guji\\plus",
+  "files": [
+    "F:\\liuyao\\guji\\plus\\京氏易传（京房）.txt",
+    "F:\\liuyao\\guji\\plus\\增删卜易.txt",
+    "F:\\liuyao\\guji\\plus\\彖.txt",
+    "F:\\liuyao\\guji\\plus\\火珠林.txt",
+    "F:\\liuyao\\guji\\plus\\系辞.txt",
+    "F:\\liuyao\\guji\\plus\\说卦.txt",
+    "F:\\liuyao\\guji\\plus\\象.txt",
+    "F:\\liuyao\\guji\\plus\\黄金策.txt"
+  ],
+  "cleaning": {
+    "stage": "plus_stage2",
+    "min_chars": 8,
+    "max_chars": 360,
+    "min_model_chars": 32,
+    "segments_jsonl": "model-ready narrative/commentary/rule text",
+    "support_segments_jsonl": "short facts, diagrams, and hexagram tables kept out of model text"
+  }
+}

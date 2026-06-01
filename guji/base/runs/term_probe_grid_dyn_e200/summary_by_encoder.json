@@ -1,0 +1,38 @@
+[
+  {
+    "encoder": "graph_no_fft",
+    "n_seeds": 10,
+    "seed_list": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "test_calibrated_bce_mean": 0.36212471425533294,
+    "test_calibrated_bce_std": 0.03464143022060348,
+    "test_threshold_micro_f1_mean": 0.4220830321311951,
+    "test_threshold_micro_f1_std": 0.04897919855247827,
+    "test_threshold_macro_f1_mean": 0.315763396024704,
+    "test_threshold_macro_f1_std": 0.051273542958380575,
+    "calibrated_bce_minus_mean_mean": -0.02373250126838684,
+    "calibrated_bce_minus_mean_std": 0.011645456828948006,
+    "calibrated_bce_minus_position_mean": 0.0041282445192337034,
+    "calibrated_bce_minus_position_std": 0.007544338608142705,
+    "threshold_micro_f1_minus_mean_mean": 0.06685496568679809,
+    "threshold_micro_f1_minus_mean_std": 0.053167805050039645,
+    "threshold_micro_f1_minus_position_mean": -0.030209621787071227,
+    "threshold_micro_f1_minus_position_std": 0.03809677966265194,
+    "threshold_macro_f1_minus_mean_mean": 0.2646496068686247,
+    "threshold_macro_f1_minus_mean_std": 0.049309884318301446,
+    "threshold_macro_f1_minus_position_mean": 0.13890430331230164,
+    "threshold_macro_f1_minus_position_std": 0.037944635711429926,
+    "best_seed_by_calibrated_bce": 8,
+    "best_seed_by_threshold_macro_f1": 0
+  }
+]

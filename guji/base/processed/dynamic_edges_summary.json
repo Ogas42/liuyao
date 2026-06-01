@@ -1,0 +1,20 @@
+{
+  "edges": 384,
+  "relation": "single_line_change",
+  "by_direction": {
+    "yang_to_yin": 192,
+    "yin_to_yang": 192
+  },
+  "by_stage": {
+    "lower_emergence": 128,
+    "middle_process": 128,
+    "upper_completion": 128
+  },
+  "schema": {
+    "source_key/target_key": "six-bit bottom-to-top hexagram keys",
+    "moving_position": "0-based yao position; moving_position_1based is human readable",
+    "direction": "yang_to_yin or yin_to_yang",
+    "source_substructures/target_substructures": "lower, upper, and mutual hexagram views",
+    "source_line_terms/target_*_terms": "weak judgment-term labels for dynamics probes"
+  }
+}

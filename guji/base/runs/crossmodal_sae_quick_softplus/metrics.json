@@ -1,0 +1,92 @@
+{
+  "config": {
+    "embeddings": "processed\\semantic_embeddings.npz",
+    "sae_checkpoint": "runs\\sae_topk_quick\\best_sae.pt",
+    "output_dir": "runs\\crossmodal_sae_quick_softplus",
+    "seed": 0,
+    "hidden_dim": 64,
+    "batch_size": 64,
+    "epochs": 30,
+    "patience": 10,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "code_weight": 1.0,
+    "active_weight": 0.2,
+    "recon_weight": 0.5,
+    "contrastive_weight": 0.1,
+    "opposite_weight": 0.02,
+    "transition_weight": 0.05,
+    "l1_weight": 0.0001,
+    "pred_top_k": 8,
+    "position_mask_prob": 0.3,
+    "line_dropout_prob": 0.15,
+    "train_hexagrams": 48,
+    "val_hexagrams": 8,
+    "device": "cpu"
+  },
+  "best_epoch": 29,
+  "splits": {
+    "train_samples": 336,
+    "val_samples": 56,
+    "test_samples": 56
+  },
+  "train": {
+    "loss": 1.127162019411723,
+    "code_mse": 0.16483690838019052,
+    "active_bce": 0.2322524810830752,
+    "recon_mse": 1.0343736211458843,
+    "contrastive": 3.872135957082113,
+    "opposite": 0.03344637807458639,
+    "transition": 0.2160883074005445,
+    "l1": 0.008448114773879448,
+    "code_cosine": 0.06476104135314624,
+    "recon_cosine": 0.031152710629006226,
+    "active_recall": 0.08138020833333333,
+    "pred_active": 8.0
+  },
+  "val": {
+    "loss": 1.1035557985305786,
+    "code_mse": 0.1030203253030777,
+    "active_bce": 0.23343458771705627,
+    "recon_mse": 1.051753282546997,
+    "contrastive": 4.179370403289795,
+    "opposite": 0.0,
+    "transition": 0.20068252086639404,
+    "l1": 0.008451174013316631,
+    "code_cosine": 0.04585259035229683,
+    "recon_cosine": -0.0051852064207196236,
+    "active_recall": 0.0602678582072258,
+    "pred_active": 8.0
+  },
+  "test": {
+    "loss": 1.016065001487732,
+    "code_mse": 0.09505672752857208,
+    "active_bce": 0.23322273790836334,
+    "recon_mse": 0.9144902229309082,
+    "contrastive": 4.1142096519470215,
+    "opposite": 0.02793838270008564,
+    "transition": 0.10276142507791519,
+    "l1": 0.008440048433840275,
+    "code_cosine": 0.05307749658823013,
+    "recon_cosine": 0.037337902933359146,
+    "active_recall": 0.0602678582072258,
+    "pred_active": 8.0
+  },
+  "baselines": {
+    "val": {
+      "mean_code_mse": 0.09644855558872223,
+      "mean_code_cosine": 0.26233330368995667,
+      "mean_active_recall": 1.0
+    },
+    "test": {
+      "mean_code_mse": 0.08933104574680328,
+      "mean_code_cosine": 0.25759217143058777,
+      "mean_active_recall": 1.0
+    }
+  },
+  "deltas": {
+    "test_code_cosine_minus_mean": -0.20451467484235764,
+    "test_code_mse_minus_mean": 0.005725681781768799,
+    "test_active_recall_minus_mean": -0.9397321417927742
+  }
+}
